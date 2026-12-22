@@ -19,7 +19,7 @@ there is this protocol called store2ucp that converts your store to something th
 - Sellers: online merchants who want AI agents to find their products.
 - Consumers of the endpoint: AI agents shopping for people.
 
-## What I know so far
+## What I know so farcad
 - I think context.dev can handle most of the scraping/data part.
 - I want to talk to merchants and confirm they need this before I build.
 

@@ -5,9 +5,9 @@
 	"scripts": {
 		"dev": "cf dev",
 		"build": "cf build",
-		"deploy": "cf deploy",
-		"db:migrate:local": "cf d1 migrations apply store2ucp-db --local",
-		"db:migrate:remote": "cf d1 migrations apply store2ucp-db",
+		"deploy": "cf deploy --secrets-file .env",
+		"db:migrate:local": "bash scripts/migrate-local.sh",
+		"db:migrate:remote": "cf d1 migrations apply \"$D1_DATABASE_ID\"",
 		"check": "cf workers types && vp check",
 		"format": "vp fmt",
 		"test": "vp test",
